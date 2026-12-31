@@ -1,4 +1,4 @@
-<a href="https://slashand.com"><img width="100%" src="https://raw.githubusercontent.com/slashand/.github/main/profile/slashand.svg" alt="Slashand — Independent software engineering in Austin, Texas"></a>
+<a href="https://slashand.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/slashand/.github/main/profile/slashand-still.webp"><img width="100%" src="https://raw.githubusercontent.com/slashand/.github/main/profile/slashand.webp" alt="Slashand — Independent software engineering in Austin, Texas"></picture></a>
 
 <p align="center">
   <a href="https://github.com/sponsors/slashand"><img align="absmiddle" width="156" height="24" alt="♡ Sponsor Slashand" src="https://raw.githubusercontent.com/slashand/.github/main/profile/sponsor-link.svg"></a>　·　
