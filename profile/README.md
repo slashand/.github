@@ -1,7 +1,7 @@
 <a href="https://slashand.com"><img width="100%" src="https://raw.githubusercontent.com/slashand/.github/main/profile/slashand.svg" alt="Slashand — Independent software engineering in Austin, Texas"></a>
 
 <p align="center">
-  <a href="https://github.com/sponsors/slashand"><strong>♡ Sponsor Slashand</strong></a>　·　
+  <a href="https://github.com/sponsors/slashand"><img align="absmiddle" width="156" height="24" alt="♡ Sponsor Slashand" src="https://raw.githubusercontent.com/slashand/.github/main/profile/sponsor-link.svg"></a>　·　
   <a href="https://slashand.com">Website</a>　·　
   <a href="https://moesis.dev">Moesis</a>　·　
   <a href="https://alphanso.dev">Alphanso</a>　·　
@@ -28,3 +28,4 @@ I am **Thomas Cayne**, the founder of Slashand. After more than 36 years in soft
 Sponsorship gives me time to maintain libraries, reproduce bugs across platforms and publish tests that other developers can run. My first goal is to bring **10 monthly sponsors** together around that work.
 
 <a href="https://github.com/sponsors/slashand"><img width="100%" src="https://raw.githubusercontent.com/slashand/.github/main/profile/sponsor.svg" alt="Sponsor Slashand on GitHub — One time or monthly"></a>
+
