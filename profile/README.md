@@ -14,12 +14,12 @@ An agent fixes a bug. The tests pass. Then it edits a shared dependency. Which r
 
 I am **Thomas Cayne**, the founder of Slashand. After more than 36 years in software engineering, I still want a better way to answer that question. It is the reason I am building Moesis and Alphanso together.
 
-| Project | What I am working on |
-| :--- | :--- |
-| **[Moesis](https://moesis.dev)** | Trace a change through a repository and review the affected files inside VS Code. |
-| **[Alphanso](https://alphanso.dev)** | Connect a test result to the code it checked and identify evidence that needs another look. |
-| **[Godfrey](https://godfre.org)** | Build a native programming language that a new developer can follow from the first line. |
-| **SDUI Blade** | Describe an interface once and render it across frameworks. |
+<p align="center">
+  <a href="https://moesis.dev"><img width="49%" src="https://raw.githubusercontent.com/slashand/.github/main/profile/moesis.webp" alt="Moesis — What could this change break? Follow a change through your workspace, inside VS Code."></a>
+  <a href="https://alphanso.dev"><img width="49%" src="https://raw.githubusercontent.com/slashand/.github/main/profile/alphanso.webp" alt="Alphanso — Which tests still count? Trace a result back to the code it checked."></a>
+  <a href="https://godfre.org"><img width="49%" src="https://raw.githubusercontent.com/slashand/.github/main/profile/godfrey.webp" alt="Godfrey — Write it clearly. Run it natively. A programming language close to plain English. Coming soon."></a>
+  <a href="https://github.com/slashand/sdui-blade-core"><img width="49%" src="https://raw.githubusercontent.com/slashand/.github/main/profile/sdui-blade.webp" alt="SDUI Blade — Can one interface fit every framework? One shared core for React, Angular and Svelte."></a>
+</p>
 
 [Explore Moesis and Alphanso](https://github.com/slashand/moesis-alphanso)　·　SDUI Blade for [React](https://github.com/slashand/sdui-blade-react), [Angular](https://github.com/slashand/sdui-blade-angular) and [Svelte](https://github.com/slashand/sdui-blade-svelte)
 
